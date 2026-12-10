@@ -22,5 +22,5 @@ of 0.3 1/nm we should get a sound speed of around 860 m/s this is a better
 agreement to the experimental results.
 
 <p align="center">
-    <img width="800" src="pictures/dcsf-shell-2.png"/>
+    <img width="800" src="pictures/dcsf-shell-3.png"/>
 </p>
