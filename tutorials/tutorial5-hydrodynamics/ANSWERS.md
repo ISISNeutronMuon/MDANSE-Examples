@@ -18,7 +18,7 @@ since looking at the spectra
 
 we can see that the following equalities $\gamma D_{T} q^2 \ll c_s q$ and 
 $\Gamma q^2 \ll c_s q$ were not satisfied. Using the results with a q-value 
-of 0.3 1/nm we should get a sound speed of around 870 m/s this is a better 
+of 0.3 1/nm we should get a sound speed of around 870 m/s, this is a better 
 agreement to the experimental results.
 
 <p align="center">
