@@ -293,7 +293,9 @@ assumptions $\gamma D_{T} q^2 \ll c_s q$ and $\Gamma q^2 \ll c_s q$ were made.
 try determining the sound speed? Try calculating it from the $S(q, \omega)$ results for 
 q-values of 0.3 and 1.0 1/nm. Ensure that you use the actual average q-value
 which can be found in `vector_generator/average_q`. For the shell at 0.3 this 
-is 0.343 and for 1.0 this is 1.01. The experimental sound speed of liquid argon at a 
+is 0.343 and for 1.0 this is 1.01. Note that in MDANSE wavevector magnitudes 
+are angular wavenumbers, ensure that you convert the energies to angular frequencies 
+when deriving the sound speed. The experimental sound speed of liquid argon at a 
 temperature of 85 K and a pressure of 592.5 mm Hg was determined to be around 
 850 m/s (Fleury and  Boon, 1969). The Argon trajectory was generated at the 
 same temperature and pressure. How well does the MD results agree with experiment?
