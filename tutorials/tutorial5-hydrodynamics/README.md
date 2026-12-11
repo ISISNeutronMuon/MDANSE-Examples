@@ -266,12 +266,16 @@ trajectory to increase the resolution and reduce the noise in our scattering fun
 
 ## Calculating the sound speed of liquid argon
 In `mdanse_ouputs` you can find the DCSF results calculated for a larger
-system (131072 atoms) and a longer simulation (20000 frames with 1001 correlation 
-frames). Have a look at the `s(q,f)/total` results run from 1.00 to 3.00 
-1/nm.
+system (131072 atoms) and a longer simulation (100000 frames with 1000 correlation 
+frames with coordinates dumped every 0.5 ps). Have a look at the 
+`s(q,f)/total` heatmap and the results for 0.3 and 1.0 1/nm.
 
 <p align="center">
     <img width="800" src="pictures/dcsf-heatmap-2.png"/>
+</p>
+
+<p align="center">
+    <img width="800" src="pictures/dcsf-shell-3.png"/>
 </p>
 
 <p align="center">
@@ -286,10 +290,15 @@ in the derivation of the equation from linear hydrodynamics the following
 assumptions $\gamma D_{T} q^2 \ll c_s q$ and $\Gamma q^2 \ll c_s q$ were made. 
 
 **Question 2**: Using the peak positions of the Brillouin doublets, can you 
-try determining the sound speed? The experimental sound speed of liquid argon at 
-a temperature of 85 K and a pressure of 592.5 mm Hg was determined
-to be around 850 m/s (Fleury and  Boon, 1969). The Argon trajectory was generated at the same 
-temperature and pressure. How well does the MD results agree with experiment?
+try determining the sound speed? Try calculating it from the $S(q, \omega)$ results for 
+q-values of 0.3 and 1.0 1/nm. Ensure that you use the actual average q-value
+which can be found in `vector_generator/average_q`. For the shell at 0.3 this 
+is 0.343 and for 1.0 this is 1.01. Note that in MDANSE wavevector magnitudes 
+are angular wavenumbers, ensure that you convert the energies to angular frequencies 
+when deriving the sound speed. The experimental sound speed of liquid argon at a 
+temperature of 85 K and a pressure of 592.5 mm Hg was determined to be around 
+850 m/s (Fleury and  Boon, 1969). The Argon trajectory was generated at the 
+same temperature and pressure. How well does the MD results agree with experiment?
 
 
 # Further reading
